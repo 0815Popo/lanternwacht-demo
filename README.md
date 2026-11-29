@@ -5,21 +5,29 @@
   </picture>
 </p>
 
-<p align="center"><b>Alpha 002.1</b> · A game by One Candle Games</p>
+<p align="center"><b>Alpha 003</b> · A game by One Candle Games</p>
 
 <p align="center"><a href="../../releases/latest"><b>Download the latest version</b></a></p>
 
 At night you carry Mira's lantern through the fog, light beacons and rescue lost villagers. By day you rebuild the village by the lighthouse. **Lanternwatch** is an isometric horde roguelite with a cozy village hub.
 
-**Alpha 002.1** covers five nights on Ashhill, then a bonus night with Tavi, the fisher's apprentice. The whole game is now in English.
+**Alpha 003** covers five nights on Ashhill, then a bonus night with Tavi, the fisher's apprentice.
 
-![Main menu](images/a0021_01_main_menu.jpg)
+![The First Watch: the evening campfire](images/a003_01_first_watch_campfire.jpg)
 
 | | |
 |---|---|
-| ![A night with Tavi](images/a0021_02_tavi_bonus_night.jpg) | ![Village dialogue](images/a0021_03_village_dialogue.jpg) |
-| ![Level-up cards](images/a0021_04_level_up.jpg) | ![The tavern counter](images/a0021_05_tavern_counter.jpg) |
-| ![The Watchbook](images/a0021_06_watchbook.jpg) | |
+| ![The Ember Seal](images/a003_02_ember_seal.jpg) | ![Flare](images/a003_03_flare.jpg) |
+| ![New card look](images/a003_04_level_up_cards.jpg) | ![Ember Call](images/a003_05_ember_call.jpg) |
+
+## New in Alpha 003
+- **The First Watch:** a new tutorial that starts in the village; every chapter can be skipped.
+- **Bigger night islands** and the **Ember Seal** on the Scarecrow Field instead of fog walls.
+- **Tavi is now 19** and playable in the bonus night.
+- **Cards and relics** with a new look.
+- **Sound:** first sound effects, ambience and village music. **Mira and the tavern Counter are now voiced** (Voice volume and Voice chatter in the settings).
+- **Village talk:** people stop, turn to Mira and look at her when she talks to them.
+- **A smoother Ember Call**, new effects and livelier faces for Mira and Tavi.
 
 ## New in Alpha 002.1
 - **The game is now fully in English** – menus, dialogue, cards, tutorial, logbook and the Watchbook.
@@ -42,7 +50,7 @@ WASD move · Space dodge · Q flare · E fire flask · hold Shift Ember call · 
 Mouse and keyboard recommended. Controllers work but are not fully tested.
 
 ## Known issues
-See the release notes: placeholder sounds, card and lightning balance not final, controllers not fully tested, the exe is not signed.
+See the release notes: only Mira and the Counter speak so far, some sounds are placeholders, balance not final, controllers not fully tested, the exe is not signed.
 
 ---
 
