@@ -5,13 +5,13 @@
   </picture>
 </p>
 
-<p align="center"><b>Alpha 003</b> · A game by One Candle Games</p>
+<p align="center"><b>Alpha 003.1</b> · A game by One Candle Games</p>
 
 <p align="center"><a href="../../releases/latest"><b>Download the latest version</b></a></p>
 
 At night you carry Mira's lantern through the fog, light beacons and rescue lost villagers. By day you rebuild the village by the lighthouse. **Lanternwatch** is an isometric horde roguelite with a cozy village hub.
 
-**Alpha 003** covers five nights on Ashhill, then a bonus night with Tavi, the fisher's apprentice.
+**Alpha 003.1** covers five nights on Ashhill, then a bonus night with Tavi, the fisher's apprentice.
 
 ![The First Watch: the evening campfire](images/a003_01_first_watch_campfire.jpg)
 
@@ -20,12 +20,16 @@ At night you carry Mira's lantern through the fog, light beacons and rescue lost
 | ![The Ember Seal](images/a003_02_ember_seal.jpg) | ![Flare](images/a003_03_flare.jpg) |
 | ![New card look](images/a003_04_level_up_cards.jpg) | ![Ember Call](images/a003_05_ember_call.jpg) |
 
+## New in Alpha 003.1 - a quieter build
+- **Quieter:** the new sound effects, ambience and voice lines are switched off for now (placeholder sounds as in earlier alphas). The village music by day stays.
+- **Optional, anonymous gameplay statistics:** asked on the first start, can be switched off any time in Settings -> "Gameplay statistics". Settings -> "Statistics & privacy" shows your install ID, "What is actually sent?" and your last note. [Privacy policy](https://www.lanternwatch.games/privacy) · deletion requests with your install ID to hello@onecandlegames.com.
+
 ## New in Alpha 003
 - **The First Watch:** a new tutorial that starts in the village; every chapter can be skipped.
 - **Bigger night islands** and the **Ember Seal** on the Scarecrow Field instead of fog walls.
 - **Tavi is now 19** and playable in the bonus night.
 - **Cards and relics** with a new look.
-- **Sound:** first sound effects, ambience and village music. **Mira and the tavern Counter are now voiced** (Voice volume and Voice chatter in the settings).
+- **Sound:** first sound effects, ambience and village music; Mira and the tavern Counter were voiced (switched off again in Alpha 003.1).
 - **Village talk:** people stop, turn to Mira and look at her when she talks to them.
 - **A smoother Ember Call**, new effects and livelier faces for Mira and Tavi.
 
@@ -50,7 +54,7 @@ WASD move · Space dodge · Q flare · E fire flask · hold Shift Ember call · 
 Mouse and keyboard recommended. Controllers work but are not fully tested.
 
 ## Known issues
-See the release notes: only Mira and the Counter speak so far, some sounds are placeholders, balance not final, controllers not fully tested, the exe is not signed.
+See the release notes: most sounds are placeholders and there are no voices for now, balance not final, controllers not fully tested, the exe is not signed.
 
 ---
 
